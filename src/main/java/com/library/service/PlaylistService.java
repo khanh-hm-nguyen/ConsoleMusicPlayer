@@ -22,4 +22,8 @@ public class PlaylistService {
 
         return true;
     }
+
+    public List<Song> getPlaylist(){
+        return playlist;
+    }
 }
