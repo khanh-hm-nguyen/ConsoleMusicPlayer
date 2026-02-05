@@ -3,9 +3,9 @@ package com.library.model;
 public class Song {
     private String title;
     private String artist;
-    private String duration;
+    private double duration;
 
-    public Song(String title, String artist, String duration) {
+    public Song(String title, String artist, double duration) {
         this.title = title;
         this.artist = artist;
         this.duration = duration;
@@ -27,11 +27,11 @@ public class Song {
         this.artist = artist;
     }
 
-    public String getDuration() {
+    public double getDuration() {
         return duration;
     }
 
-    public void setDuration(String duration) {
+    public void setDuration(double duration) {
         this.duration = duration;
     }
 
